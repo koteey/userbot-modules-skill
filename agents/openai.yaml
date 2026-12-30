@@ -1,0 +1,4 @@
+interface:
+  display_name: "Модули Telegram-юзерботов"
+  short_description: "Модули Heroku, Hikka, MCUB и FoxUserbot"
+  default_prompt: "Используй $userbot-modules для создания модуля Telegram-юзербота."
